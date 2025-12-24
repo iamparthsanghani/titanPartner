@@ -1,0 +1,45 @@
+{
+  "@@locale": "en",
+  "appTitle": "Titan Group Demo",
+  "@appTitle": {
+    "description": "The application title"
+  },
+  "servicesTitle": "Titan Group Services",
+  "@servicesTitle": {
+    "description": "Title for the services page"
+  },
+  "loadingServices": "Loading services...",
+  "@loadingServices": {
+    "description": "Loading message for services"
+  },
+  "errorOccurred": "An error occurred",
+  "@errorOccurred": {
+    "description": "Generic error message"
+  },
+  "noServicesAvailable": "No services available",
+  "@noServicesAvailable": {
+    "description": "Message when no services are found"
+  },
+  "serverError": "Server error: {statusCode}",
+  "@serverError": {
+    "description": "Server error message",
+    "placeholders": {
+      "statusCode": {
+        "type": "int"
+      }
+    }
+  },
+  "responseParsingFailed": "Response parsing failed",
+  "@responseParsingFailed": {
+    "description": "Error when parsing API response fails"
+  },
+  "noInternetConnection": "No internet connection",
+  "@noInternetConnection": {
+    "description": "Error when there's no internet connection"
+  },
+  "invalidServiceModelFormat": "Invalid ServiceModel format",
+  "@invalidServiceModelFormat": {
+    "description": "Error when ServiceModel parsing fails"
+  }
+}
+
